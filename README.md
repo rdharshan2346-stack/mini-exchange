@@ -3,6 +3,9 @@
 Practice trading on a live order book. You get ₹1,00,000 of practice money and a
 made-up stock, with simulated traders on the other side.
 
+**Live demo:** https://mini-exchange-hiz5.onrender.com
+(free hosting, so the first visit after a quiet spell can take about a minute)
+
 This is a learning project. It is not connected to any real market or broker.
 
 ## What it does
